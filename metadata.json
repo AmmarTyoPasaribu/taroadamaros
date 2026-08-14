@@ -1,0 +1,8 @@
+{
+  "name": "Website Kelurahan Taroada Maros",
+  "description": "Website Profil Resmi Kelurahan Taroada, Kecamatan Turikale, Kabupaten Maros. Menyediakan informasi profil wilayah, sejarah, visi misi, statistik penduduk, transparansi anggaran, UMKM lokal, dan layanan administrasi surat digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

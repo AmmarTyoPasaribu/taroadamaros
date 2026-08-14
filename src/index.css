@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gov-blue-50: #f0f7ff;
+  --color-gov-blue-100: #e0effe;
+  --color-gov-blue-200: #bae0fd;
+  --color-gov-blue-500: #0284c7;
+  --color-gov-blue-600: #025a9c;
+  --color-gov-blue-700: #03487c;
+  --color-gov-blue-800: #073e65;
+  --color-gov-blue-900: #0c3554;
+  
+  --color-gov-gold-100: #fef9c3;
+  --color-gov-gold-500: #eab308;
+  --color-gov-gold-600: #ca8a04;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+/* Custom styles for running text and smooth elements */
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 45s linear infinite;
+  white-space: nowrap;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* ==================== HIGH DENSITY & OFFICIAL GOV OVERRIDES ==================== */
+/* High density means sharp borders, compact spacing, smaller high-contrast text, and structured layouts */
+
+/* Reset bubbly border radiuses to a professional, sharp look */
+.rounded-3xl, .rounded-2xl {
+  border-radius: 0.5rem !important; /* Sharp 8px radius */
+}
+
+.rounded-xl {
+  border-radius: 0.375rem !important; /* Sharp 6px radius */
+}
+
+/* Refine cards to look solid, sharp, with clean thin borders and flat/minimal shadow */
+.bg-white {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.border-gray-100 {
+  border-color: #e2e8f0 !important; /* border-slate-200 */
+}
+
+/* Make tables tighter and more readable */
+table {
+  font-size: 0.8125rem !important; /* Tight text-xs/sm */
+}
+
+table th {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  background-color: #f8fafc !important; /* bg-slate-50 */
+  color: #334155 !important; /* text-slate-700 */
+  font-weight: 700 !important;
+  border-bottom: 2px solid #cbd5e1 !important;
+}
+
+table td {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* Dense form inputs */
+input, select, textarea {
+  font-size: 0.8125rem !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  border-radius: 0.375rem !important; /* rounded-md */
+}
+
+/* Tighter grid gaps and section spacing */
+.space-y-16 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse)) !important;
+}
+
+.py-16 {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+.py-12 {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+}
+
+.mb-12 {
+  margin-bottom: 1.5rem !important;
+}
+
+.mb-10 {
+  margin-bottom: 1.25rem !important;
+}
+
+/* Streamlined buttons */
+button, .btn {
+  border-radius: 0.375rem !important;
+}
+
